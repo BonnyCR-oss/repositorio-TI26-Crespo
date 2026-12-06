@@ -1,0 +1,22 @@
+{
+  "model": "DecisionTreeRegressor",
+  "criterion": "squared_error",
+  "max_depth": 15,
+  "min_samples_leaf": 20,
+  "n_leaves": 3247,
+  "train_size": 128736,
+  "test_size": 26352,
+  "mae": 52.5,
+  "mse": 9473.251,
+  "rmse": 97.331,
+  "r2": 0.9447,
+  "baseline_rmse": 160.834,
+  "baseline_r2": 0.849,
+  "top_features": {
+    "ridership_lag_168h": 0.9241,
+    "ridership_lag_1h": 0.0318,
+    "ridership_lag_24h": 0.0267,
+    "hour": 0.0089,
+    "ridership_roll_mean_24h": 0.002
+  }
+}
