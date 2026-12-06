@@ -1,0 +1,35 @@
+{
+  "model": "Multi-Armed Bandits",
+  "episodes": 1500,
+  "runs": 30,
+  "n_arms": 6,
+  "optimal_arm": "A1_Proporcional_Media",
+  "optimal_expected_reward_kusd": 1.196,
+  "best_policy": "Thompson-Sampling",
+  "policies": {
+    "Thompson-Sampling": {
+      "final_mean_reward": 0.706,
+      "total_reward": 1222.5,
+      "cumulative_regret": 444.82,
+      "optimal_selection_pct": 29.2
+    },
+    "Epsilon-Greedy": {
+      "final_mean_reward": 0.558,
+      "total_reward": 1024.9,
+      "cumulative_regret": 642.61,
+      "optimal_selection_pct": 34.2
+    },
+    "UCB1": {
+      "final_mean_reward": 0.362,
+      "total_reward": 778.8,
+      "cumulative_regret": 892.12,
+      "optimal_selection_pct": 36.0
+    },
+    "Random": {
+      "final_mean_reward": -0.421,
+      "total_reward": -359.8,
+      "cumulative_regret": 2030.59,
+      "optimal_selection_pct": 16.2
+    }
+  }
+}
