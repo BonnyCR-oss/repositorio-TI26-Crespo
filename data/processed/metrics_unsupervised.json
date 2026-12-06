@@ -1,0 +1,17 @@
+{
+  "model": "HierarchicalClustering",
+  "linkage": "ward",
+  "k": 3,
+  "silhouette_score": 0.306,
+  "cophenetic_correlation": 0.582,
+  "cluster_sizes": {
+    "1": 7,
+    "2": 9,
+    "3": 2
+  },
+  "cluster_mean_ridership": {
+    "1": 604.8,
+    "2": 383.9,
+    "3": 219.8
+  }
+}
